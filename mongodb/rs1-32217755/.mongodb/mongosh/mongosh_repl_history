@@ -1,0 +1,97 @@
+exit
+sh.shardCollection("labdb.meta_test", { key: 1 })
+db.createCollection("meta_test")
+cls
+clear
+use labtap
+sh.shardCollection("labdb.meta_test", { key: 1 })
+db.createCollection("meta_test")
+cls
+exit
+db.createCollection("meta_test")
+use labdb
+cls
+exit
+db.orders.countDocuments()
+use labdb
+db.printShardingStatus()
+cls
+db.printShardingStatus()
+use admin
+cls
+clear
+sh.status()
+exit
+cls
+db.orders.getShardDistribution()
+sh.status()
+cls
+clear
+db.orders.countDocuments()
+}
+  })
+    created_at: new Date()
+    price: (i % 10) * 1000,
+    item: "item-" + (i % 10),
+    user_id: i,
+  db.orders.insertOne({
+for (let i = 0; i < 1000; i++) {
+cls
+clear
+sh.shardCollection("labdb.orders", { user_id: "hashed" })
+sh.enableSharding("labdb")
+use labdb
+exit
+sh.status()
+cls
+clear
+}
+  })
+    created_at: new Date()
+    name: "user-" + i,
+    user_id: i,
+  db.users.insertOne({
+for (let i = 0; i < 1000; i++) {
+sh.shardCollection("appdb.users", { user_id: "hashed" })
+sh.enableSharding("appdb")
+use appdb
+cls
+sh.status()
+sh.addShard("shard2Repl/192.168.0.106:27018")
+sh.addShard("shard1Repl/192.168.0.226:27018")
+sh.status()
+exit
+rs.status()
+})
+  ]
+    { _id: 0, host: "192.168.0.42:27019" }  // rs1 내부 IP로 변경
+  members: [
+  configsvr: true,
+  _id: "configReplSet",
+rs.initiate({
+cls
+exit
+cls
+exit
+rs.status()
+cls
+clear
+exit
+cls
+db.test.find()
+db.test.insertOne({ host: "rs1", msg: "hello from primary", ts: new Date() })
+use replica_test
+cls
+clear
+exit
+cls
+clear
+rs.status()
+})
+  ]
+    { _id: 2, host: "192.168.0.106:27017", priority: 1 }
+    { _id: 1, host: "192.168.0.226:27017", priority: 1 },
+    { _id: 0, host: "192.168.0.42:27017", priority: 2 },
+  members: [
+  _id: "rs0",
+rs.initiate({

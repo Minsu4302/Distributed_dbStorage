@@ -1,0 +1,16 @@
+exit
+db.users.countDocuments()
+use appdb
+exit;
+rs.status()
+})
+  ]
+    { _id: 0, host: "192.168.0.106:27018" }  // rs3 IP
+  members: [
+  _id: "shard2Repl",
+rs.initiate({
+cls
+exit
+db.test.find()
+db.getMongo().setReadPref("secondaryPreferred")
+use replica_test

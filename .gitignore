@@ -1,0 +1,93 @@
+# 민감한 정보 및 임시 파일
+
+## SSH/보안 키
+*.pub
+*.pem
+*.key
+*.ppk
+/root/.ssh/authorized_keys
+.ssh/
+
+## 패스워드 및 자격증명
+mysql_credentials.txt
+mongodb_credentials.txt
+ceph_credentials.txt
+ceph.client.admin.keyring
+ceph.client.*.keyring
+ceph.keyring
+
+## 설정 파일 중 민감한 정보
+.env
+.env.local
+.env.*.local
+*.conf.secret
+
+## Ceph 관련 민감 파일
+ceph.conf.bak
+ceph-deploy-ceph.log
+ceph-deploy-*.log
+
+## MongoDB 관련 민감 파일
+mongodb-keyfile
+.mongorc.js
+
+## 로그 파일 (대용량)
+*.log
+logs/
+*.gz
+
+## OS 및 IDE 관련
+.DS_Store
+.AppleDouble
+.LSOverride
+*.sublime-project
+*.sublime-workspace
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+
+## 개발 환경
+venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+*.egg-info/
+dist/
+build/
+
+## Python 가상환경 (용량 큰 파일)
+# venv-mongo는 이미 로컬 파일이므로 주석 처리
+# venv-mongo/ 
+
+## 임시 파일
+*.tmp
+*.temp
+*.bak
+.*.swp
+*.swn
+
+## 코드 서버 설정 (민감할 수 있음)
+**/vscode/.config/code-server/config.yaml
+.config/code-server/config.yaml
+
+## Kubernetes/클라우드 설정
+kubeconfig
+*.yaml.enc
+secrets/
+
+## 대용량 파일 (필요시 제외)
+*.iso
+*.tar.gz
+*.zip
+*.tar
+docker-volumes/
+
+## CloudStack 관련 민감 정보
+cloudstack-credentials.txt
+cloudstack-config.json

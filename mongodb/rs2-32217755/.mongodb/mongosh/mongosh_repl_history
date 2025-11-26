@@ -1,0 +1,30 @@
+exit
+db.users.countDocuments()
+use appdb
+exit;
+cls
+clear
+exit;
+rs.status()
+})
+  ]
+    { _id: 0, host: "192.168.0.226:27018" }  // rs2 IP
+  members: [
+  _id: "shard1Repl",
+rs.initiate({
+cls
+exit
+db.test.find()
+db.test.insertOne({ host: "newPrimary", msg: "after failover", ts: new Date() })
+use replica_test
+cls
+rs.status()
+cls
+clear
+exit
+cls
+db.test.find()
+db.getMongo().setReadPref("secondaryPreferred")
+use replica_test
+cls
+rs.isMaster()
